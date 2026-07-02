@@ -1,0 +1,15 @@
+# Android
+**/local.properties
+**/.gradle/
+**/build/
+**/.idea/
+*.iml
+*.apk
+*.aab
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+*.log

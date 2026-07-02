@@ -1,0 +1,17 @@
+# FRP 服务端配置 — 独立于 jywz，仅占用 7000/7500/18001-18099
+bindAddr = "0.0.0.0"
+bindPort = 7000
+
+[auth]
+method = "token"
+token = "caMBHGdti8hA5VTrDNIYfPJSsOuk4XxK"
+
+[webServer]
+addr = "0.0.0.0"
+port = 7500
+user = "admin"
+password = "SWGVPbEai7KvjzTX"
+
+[[allowPorts]]
+start = 18001
+end = 18099

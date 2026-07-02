@@ -1,0 +1,13 @@
+serverAddr = "127.0.0.1"
+serverPort = 7000
+
+[auth]
+method = "token"
+token = "caMBHGdti8hA5VTrDNIYfPJSsOuk4XxK"
+
+[[proxies]]
+name = "adb_001"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 5555
+remotePort = 18001
